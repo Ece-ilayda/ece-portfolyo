@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gençlik Merkezi | Ece</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="project-detail-page">
+
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+  <div class="logo"><a href="index.html">ece</a></div>
+
+<nav class="vertical-menu">
+    <ul>
+      <li><a href="index.html" class="nav-link">ANASAYFA</a></li>
+      <li><a href="projects.html" class="nav-link active">PROJELERİM</a></li>
+      <li><a href="about.html" class="nav-link">HAKKIMDA</a></li>
+      <li><a href="contact.html" class="nav-link">İLETİŞİM</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    
+    <section class="project-hero">
+        <img src="image/arch1.jpg"  class="hero-img">
+        <div class="hero-overlay">
+            <h1>Gençlik Merkezi</h1>
+            
+        </div>
+    </section>
+
+   
+
+    <div class="project-content">
+        <div class="content-grid">
+            <div class="text-column">
+                <h2 class="section-header">PROJE RAPORU</h2>
+                <p>
+                    Balat’ın tarihi dokusunda, iki okulun kesişim noktasında yer alan bu proje; öğrencilerin okul sonrası vakit geçirebileceği bir 'üretim ve etkileşim' durağıdır. Yapı; zemin katta oyunla bütünleşen çocuk kütüphanesi, üst katlarda teraslı çalışma alanları ve üretim atölyeleriyle dikeyde zenginleşen bir kurguya sahiptir. Yarı doğal ışık alan bodrum kat ise sergi ve etkinlikler için dönüştürülebilen esnek bir hacim sunar </p>
+            </div>
+          
+    </div>
+
+    <div class="drawings-section">
+        <h2 class="section-header center">TEKNİK ÇİZİMLER</h2>
+        
+        <div class="drawing-grid">
+            <div class="drawing-item">
+                <img src="image/Ekran görüntüsü 2025-11-01 215310.png"onclick="openLightbox(this)">
+                <span class="drawing-label">1.KAT PLANI </span>
+            </div>
+            <div class="drawing-item">
+                <img src="image/Ekran görüntüsü 2025-11-01 215118.png"onclick="openLightbox(this)">
+                <span class="drawing-label">2.KAT PLANI</span>
+            </div>
+             <div class="drawing-item full-width">
+                <img src="image/Ekran görüntüsü 2025-11-01 215157.png" onclick="openLightbox(this)">
+                <span class="drawing-label">BODRUM KAT PLANI</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="gallery-section">
+        <h2 class="section-header center">KESİTLER</h2>
+        <div class="gallery-grid">
+            <img src="image/ARCH2 KESİT 2.jpg"onclick="openLightbox(this)">
+            <img src="image/ARCH2 KESİT3.jpg" onclick="openLightbox(this)">
+            <img src="image/ARCH2 KESİT 1.jpeg" onclick="openLightbox(this)">
+        </div>
+    </div>
+
+    <div class="next-project">
+        <a href="arch1.html">SONRAKİ PROJE: SANAT GALERİSİ-></a>
+    </div>
+
+  </main>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <span class="close-btn">&times;</span>
+      <img id="lightbox-img" src="">
+  </div>
+
+  <button id="scrollTopBtn" title="Yukarı Çık">
+      <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
